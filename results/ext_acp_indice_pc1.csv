@@ -1,0 +1,228 @@
+Country,indice_PC1,rang,region
+Cayman Islands,4.46,1,Amérique latine et Caraïbes
+Bermuda,4.29,2,Amérique du Nord
+Macau,4.24,3,Asie (hors Proche-Orient)
+Luxembourg,4.18,4,Europe de l'Ouest
+Monaco,4.13,5,Europe de l'Ouest
+Hong Kong,4.0,6,Asie (hors Proche-Orient)
+United States,3.82,7,Amérique du Nord
+Jersey,3.55,8,Europe de l'Ouest
+Guernsey,3.39,9,Europe de l'Ouest
+Denmark,3.16,10,Europe de l'Ouest
+Switzerland,3.12,11,Europe de l'Ouest
+Singapore,3.1,12,Asie (hors Proche-Orient)
+Germany,3.04,13,Europe de l'Ouest
+Iceland,3.03,14,Europe de l'Ouest
+Sweden,2.98,15,Europe de l'Ouest
+San Marino,2.96,16,Europe de l'Ouest
+Isle of Man,2.95,17,Europe de l'Ouest
+France,2.95,18,Europe de l'Ouest
+British Virgin Is.,2.91,19,Amérique latine et Caraïbes
+United Kingdom,2.9,20,Europe de l'Ouest
+Canada,2.89,21,Amérique du Nord
+Australia,2.87,22,Océanie
+Netherlands,2.8,23,Europe de l'Ouest
+Belgium,2.76,24,Europe de l'Ouest
+Taiwan,2.75,25,Asie (hors Proche-Orient)
+Gibraltar,2.72,26,Europe de l'Ouest
+Aruba,2.72,27,Amérique latine et Caraïbes
+Japan,2.72,28,Asie (hors Proche-Orient)
+Austria,2.65,29,Europe de l'Ouest
+Norway,2.59,30,Europe de l'Ouest
+Malta,2.56,31,Europe de l'Ouest
+Greece,2.54,32,Europe de l'Ouest
+Italy,2.53,33,Europe de l'Ouest
+Virgin Islands,2.5,34,Amérique latine et Caraïbes
+Liechtenstein,2.49,35,Europe de l'Ouest
+Finland,2.39,36,Europe de l'Ouest
+Spain,2.27,37,Europe de l'Ouest
+Barbados,2.26,38,Amérique latine et Caraïbes
+New Zealand,2.24,39,Océanie
+Martinique,2.23,40,Amérique latine et Caraïbes
+Andorra,2.18,41,Europe de l'Ouest
+Ireland,2.13,42,Europe de l'Ouest
+Netherlands Antilles,2.11,43,Amérique latine et Caraïbes
+"Korea, South",2.09,44,Asie (hors Proche-Orient)
+Anguilla,2.05,45,Amérique latine et Caraïbes
+"Bahamas, The",2.05,46,Amérique latine et Caraïbes
+Israel,2.02,47,Proche-Orient
+Slovenia,1.96,48,Europe de l'Est
+French Polynesia,1.93,49,Océanie
+Portugal,1.91,50,Europe de l'Ouest
+Palau,1.89,51,Océanie
+Guam,1.87,52,Océanie
+Cyprus,1.87,53,Proche-Orient
+Saint Kitts & Nevis,1.79,54,Amérique latine et Caraïbes
+Antigua & Barbuda,1.77,55,Amérique latine et Caraïbes
+St Pierre & Miquelon,1.71,56,Amérique du Nord
+Czech Republic,1.7,57,Europe de l'Est
+N. Mariana Islands,1.7,58,Océanie
+Hungary,1.68,59,Europe de l'Est
+Poland,1.6,60,Europe de l'Est
+Croatia,1.59,61,Europe de l'Est
+Faroe Islands,1.54,62,Europe de l'Ouest
+Latvia,1.5,63,Pays baltes
+Estonia,1.48,64,Pays baltes
+Slovakia,1.47,65,Europe de l'Est
+Bahrain,1.46,66,Proche-Orient
+Lithuania,1.41,67,Pays baltes
+Puerto Rico,1.38,68,Amérique latine et Caraïbes
+Guadeloupe,1.37,69,Amérique latine et Caraïbes
+New Caledonia,1.34,70,Océanie
+Reunion,1.31,71,Afrique subsaharienne
+Greenland,1.29,72,Amérique du Nord
+Kuwait,1.24,73,Proche-Orient
+Mauritius,1.23,74,Afrique subsaharienne
+Costa Rica,1.21,75,Amérique latine et Caraïbes
+French Guiana,1.18,76,Amérique latine et Caraïbes
+Uruguay,1.14,77,Amérique latine et Caraïbes
+Turks & Caicos Is,1.12,78,Amérique latine et Caraïbes
+Grenada,1.09,79,Amérique latine et Caraïbes
+United Arab Emirates,1.05,80,Proche-Orient
+Cuba,1.0,81,Amérique latine et Caraïbes
+Russia,0.99,82,CEI
+Brunei,0.98,83,Asie (hors Proche-Orient)
+Belarus,0.93,84,CEI
+Bulgaria,0.9,85,Europe de l'Est
+Mexico,0.9,86,Amérique latine et Caraïbes
+Cook Islands,0.85,87,Océanie
+Saint Helena,0.85,88,Afrique subsaharienne
+Panama,0.84,89,Amérique latine et Caraïbes
+Jordan,0.83,90,Proche-Orient
+Argentina,0.81,91,Amérique latine et Caraïbes
+Fiji,0.78,92,Océanie
+Macedonia,0.78,93,Europe de l'Est
+Chile,0.74,94,Amérique latine et Caraïbes
+Saint Lucia,0.67,95,Amérique latine et Caraïbes
+Saint Vincent and the Grenadines,0.67,96,Amérique latine et Caraïbes
+Montserrat,0.66,97,Amérique latine et Caraïbes
+Qatar,0.66,98,Proche-Orient
+Lebanon,0.61,99,Proche-Orient
+Bosnia & Herzegovina,0.61,100,Europe de l'Est
+American Samoa,0.61,101,Océanie
+Romania,0.59,102,Europe de l'Est
+Trinidad & Tobago,0.54,103,Amérique latine et Caraïbes
+Seychelles,0.53,104,Afrique subsaharienne
+Gaza Strip,0.5,105,Proche-Orient
+Venezuela,0.42,106,Amérique latine et Caraïbes
+Serbia,0.42,107,Europe de l'Est
+Turkey,0.4,108,Proche-Orient
+Nauru,0.4,109,Océanie
+Jamaica,0.36,110,Amérique latine et Caraïbes
+Brazil,0.35,111,Amérique latine et Caraïbes
+Kazakhstan,0.33,112,CEI
+Thailand,0.3,113,Asie (hors Proche-Orient)
+Georgia,0.27,114,CEI
+Suriname,0.26,115,Amérique latine et Caraïbes
+Dominica,0.25,116,Amérique latine et Caraïbes
+Colombia,0.22,117,Amérique latine et Caraïbes
+Ecuador,0.2,118,Amérique latine et Caraïbes
+Peru,0.2,119,Amérique latine et Caraïbes
+West Bank,0.11,120,Proche-Orient
+Malaysia,0.11,121,Asie (hors Proche-Orient)
+China,0.1,122,Asie (hors Proche-Orient)
+Sri Lanka,0.1,123,Asie (hors Proche-Orient)
+Ukraine,0.09,124,CEI
+Tunisia,0.05,125,Afrique du Nord
+"Micronesia, Fed. St.",0.04,126,Océanie
+Western Sahara,-0.05,127,Afrique du Nord
+Albania,-0.06,128,Europe de l'Est
+Belize,-0.07,129,Amérique latine et Caraïbes
+Iran,-0.07,130,Asie (hors Proche-Orient)
+El Salvador,-0.11,131,Amérique latine et Caraïbes
+Oman,-0.11,132,Proche-Orient
+Moldova,-0.12,133,CEI
+Dominican Republic,-0.12,134,Amérique latine et Caraïbes
+Armenia,-0.16,135,CEI
+Tuvalu,-0.16,136,Océanie
+Tonga,-0.17,137,Océanie
+Saudi Arabia,-0.22,138,Proche-Orient
+Philippines,-0.23,139,Asie (hors Proche-Orient)
+Libya,-0.32,140,Afrique du Nord
+Vietnam,-0.37,141,Asie (hors Proche-Orient)
+Kiribati,-0.42,142,Océanie
+Paraguay,-0.43,143,Amérique latine et Caraïbes
+South Africa,-0.44,144,Afrique subsaharienne
+Samoa,-0.44,145,Océanie
+Maldives,-0.5,146,Asie (hors Proche-Orient)
+Wallis and Futuna,-0.55,147,Océanie
+Mongolia,-0.57,148,Asie (hors Proche-Orient)
+Cape Verde,-0.58,149,Afrique subsaharienne
+Indonesia,-0.65,150,Asie (hors Proche-Orient)
+East Timor,-0.69,151,Asie (hors Proche-Orient)
+"Korea, North",-0.7,152,Asie (hors Proche-Orient)
+Honduras,-0.73,153,Amérique latine et Caraïbes
+Syria,-0.74,154,Proche-Orient
+Nicaragua,-0.77,155,Amérique latine et Caraïbes
+Bolivia,-0.78,156,Amérique latine et Caraïbes
+Algeria,-0.79,157,Afrique du Nord
+Guyana,-0.8,158,Amérique latine et Caraïbes
+Egypt,-0.91,159,Afrique du Nord
+Guatemala,-0.96,160,Amérique latine et Caraïbes
+Namibia,-0.97,161,Afrique subsaharienne
+Mayotte,-1.01,162,Afrique subsaharienne
+Marshall Islands,-1.02,163,Océanie
+Kyrgyzstan,-1.07,164,CEI
+Azerbaijan,-1.11,165,CEI
+Sao Tome & Principe,-1.14,166,Afrique subsaharienne
+Solomon Islands,-1.24,167,Océanie
+Turkmenistan,-1.32,168,CEI
+India,-1.33,169,Asie (hors Proche-Orient)
+Vanuatu,-1.49,170,Océanie
+Botswana,-1.51,171,Afrique subsaharienne
+Morocco,-1.51,172,Afrique du Nord
+Uzbekistan,-1.59,173,CEI
+Kenya,-1.69,174,Afrique subsaharienne
+Zimbabwe,-1.76,175,Afrique subsaharienne
+Bangladesh,-1.8,176,Asie (hors Proche-Orient)
+Eritrea,-1.83,177,Afrique subsaharienne
+Senegal,-2.01,178,Afrique subsaharienne
+Tajikistan,-2.03,179,CEI
+Gabon,-2.11,180,Afrique subsaharienne
+Pakistan,-2.2,181,Asie (hors Proche-Orient)
+Ghana,-2.23,182,Afrique subsaharienne
+Iraq,-2.32,183,Proche-Orient
+Burma,-2.34,184,Asie (hors Proche-Orient)
+Cambodia,-2.45,185,Asie (hors Proche-Orient)
+Swaziland,-2.54,186,Afrique subsaharienne
+Papua New Guinea,-2.56,187,Océanie
+Madagascar,-2.56,188,Afrique subsaharienne
+Comoros,-2.58,189,Afrique subsaharienne
+"Congo, Repub. of the",-2.61,190,Afrique subsaharienne
+Lesotho,-2.63,191,Afrique subsaharienne
+Yemen,-2.68,192,Proche-Orient
+Haiti,-2.7,193,Amérique latine et Caraïbes
+Sudan,-2.72,194,Afrique subsaharienne
+Togo,-2.84,195,Afrique subsaharienne
+Cameroon,-2.86,196,Afrique subsaharienne
+Equatorial Guinea,-2.87,197,Afrique subsaharienne
+Djibouti,-2.88,198,Afrique subsaharienne
+Uganda,-2.9,199,Afrique subsaharienne
+Zambia,-2.91,200,Afrique subsaharienne
+Nepal,-2.91,201,Asie (hors Proche-Orient)
+"Gambia, The",-2.94,202,Afrique subsaharienne
+Cote d'Ivoire,-2.98,203,Afrique subsaharienne
+Mauritania,-3.16,204,Afrique subsaharienne
+Benin,-3.18,205,Afrique subsaharienne
+Rwanda,-3.47,206,Afrique subsaharienne
+Bhutan,-3.51,207,Asie (hors Proche-Orient)
+Tanzania,-3.53,208,Afrique subsaharienne
+Laos,-3.57,209,Asie (hors Proche-Orient)
+Malawi,-3.65,210,Afrique subsaharienne
+Nigeria,-3.69,211,Afrique subsaharienne
+Burundi,-3.77,212,Afrique subsaharienne
+Guinea,-3.83,213,Afrique subsaharienne
+Chad,-4.03,214,Afrique subsaharienne
+Ethiopia,-4.03,215,Afrique subsaharienne
+"Congo, Dem. Rep.",-4.13,216,Afrique subsaharienne
+Burkina Faso,-4.16,217,Afrique subsaharienne
+Mozambique,-4.17,218,Afrique subsaharienne
+Central African Rep.,-4.47,219,Afrique subsaharienne
+Mali,-4.79,220,Afrique subsaharienne
+Guinea-Bissau,-4.95,221,Afrique subsaharienne
+Afghanistan,-5.01,222,Asie (hors Proche-Orient)
+Niger,-5.34,223,Afrique subsaharienne
+Angola,-5.39,224,Afrique subsaharienne
+Somalia,-5.44,225,Afrique subsaharienne
+Sierra Leone,-6.01,226,Afrique subsaharienne
+Liberia,-6.02,227,Afrique subsaharienne

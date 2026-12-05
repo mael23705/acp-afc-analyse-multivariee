@@ -1,0 +1,20 @@
+{
+  "chi2": 29.7017,
+  "dof": 12,
+  "p_value": 0.0031,
+  "cramer_v": 0.1235,
+  "min_expected": 5.3251,
+  "n": 649,
+  "valeurs_propres": [
+    0.0343,
+    0.0109,
+    0.0006
+  ],
+  "inertie_%": [
+    74.96,
+    23.78,
+    1.26
+  ],
+  "inertie_totale": 0.04577,
+  "controle_inertie_egale_chi2_sur_n": true
+}

@@ -1,0 +1,30 @@
+{
+  "axes_kaiser": 5,
+  "P(lambda5>1)_bootstrap": 0.984,
+  "P(lambda4>1)_bootstrap": 1.0,
+  "silhouette_par_k": {
+    "2": 0.284,
+    "3": 0.222,
+    "4": 0.252,
+    "5": 0.21,
+    "6": 0.221,
+    "7": 0.206,
+    "8": 0.211
+  },
+  "k_silhouette_max": 2,
+  "k_retenu": 4,
+  "ARI_kmeans_vs_ward": 0.345,
+  "silhouette_k_retenu": 0.252,
+  "effectifs_classes": {
+    "1": 7,
+    "2": 112,
+    "3": 38,
+    "4": 70
+  },
+  "spearman_indice_PC1": {
+    "PIB/hab": 0.904,
+    "Alphabétisation": 0.739,
+    "Mortalité infantile": -0.945,
+    "Téléphones": 0.953
+  }
+}

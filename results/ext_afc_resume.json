@@ -1,0 +1,34 @@
+{
+  "Mjob_x_reason": {
+    "chi2": 29.702,
+    "p_asymptotique": 0.0031,
+    "p_permutation_10000": 0.003,
+    "V": 0.1235,
+    "V_IC95_bootstrap": [
+      0.105,
+      0.187
+    ]
+  },
+  "Mjob_x_Fjob": {
+    "chi2": 134.3821,
+    "dof": 16,
+    "p_value": 0.0,
+    "cramer_v": 0.2275,
+    "min_expected": 1.7011,
+    "n": 649
+  },
+  "ACM": {
+    "inertie_brute_%": [
+      12.49,
+      10.77,
+      10.47,
+      9.64
+    ],
+    "Benzecri_%": [
+      58.49,
+      20.05,
+      15.52,
+      5.75
+    ]
+  }
+}
